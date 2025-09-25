@@ -1,0 +1,15 @@
+*{
+    color: green;
+}
+div{
+    background-color: yellow;
+}
+
+a{
+    color: red;
+}
+
+h1, h2, p {
+    text-align: right;
+    color: blue
+}
